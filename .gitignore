@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment variables
+server/.env
+
+# Dependencies
+node_modules/
+server/node_modules/
